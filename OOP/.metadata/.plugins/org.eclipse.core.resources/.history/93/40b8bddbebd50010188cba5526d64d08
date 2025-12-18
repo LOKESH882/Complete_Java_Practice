@@ -1,0 +1,9 @@
+package Abstraction;
+
+public class Vehicle {
+	String color;
+	double price;
+	
+	
+	
+}

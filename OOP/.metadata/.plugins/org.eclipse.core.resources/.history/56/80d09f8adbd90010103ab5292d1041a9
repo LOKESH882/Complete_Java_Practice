@@ -1,0 +1,10 @@
+package lambda;
+@FunctionalInterface
+public interface Check {
+		
+	void m1();
+	
+	public static void m2() {
+		System.out.println("Static m2() method!");
+	}
+}

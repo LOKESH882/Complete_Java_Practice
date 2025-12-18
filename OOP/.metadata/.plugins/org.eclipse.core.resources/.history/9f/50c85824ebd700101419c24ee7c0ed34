@@ -1,0 +1,9 @@
+package Abstraction;
+
+public class Child implements Members{
+	
+	public void m3() {
+		System.out.println("Abstract method implementation!");
+	}
+
+}

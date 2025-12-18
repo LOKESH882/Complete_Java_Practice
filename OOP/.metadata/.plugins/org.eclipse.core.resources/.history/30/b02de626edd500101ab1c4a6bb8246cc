@@ -1,0 +1,14 @@
+package Abstraction;
+
+public abstract class Parent {
+	public void carLoan() {
+		System.out.println("Car load paid by Parent");
+	}
+	public abstract void homeLoan();
+	
+	public abstract void goldLoan();
+}
+
+class Raju extends Parent{
+	
+}

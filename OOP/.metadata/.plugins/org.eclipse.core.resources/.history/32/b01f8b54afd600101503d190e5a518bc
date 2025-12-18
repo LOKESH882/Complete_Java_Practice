@@ -1,0 +1,14 @@
+package Abstraction;
+
+public class NokiaC4 implements Nokia{
+	@Override
+	public void call() {
+		System.out.println("Calling :");
+		
+	}
+	
+	public void addContact() {
+		System.out.println("Adding contacts");
+	}
+	
+}

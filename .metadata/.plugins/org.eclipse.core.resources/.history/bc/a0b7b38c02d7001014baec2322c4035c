@@ -1,0 +1,35 @@
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class jdbc {
+
+	public static void main(String[] args) {
+		
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			System.out.println("Class Loaded Successfully...");
+			Connection connection=DriverManager.getConnection("jdbc:mysql://localhost:3306/lokesh1","root","Lokesh@882");
+			System.out.println("Connection Established...");
+			Statement statement=connection.createStatement();
+			System.out.println("Statement Created...");
+			String str="select * from student";
+			ResultSet result=statement.executeQuery(str);
+			while(result.next()) {
+				System.out.println("ID:"+result.getInt(1));
+			}
+			
+			
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+
+	}
+
+}

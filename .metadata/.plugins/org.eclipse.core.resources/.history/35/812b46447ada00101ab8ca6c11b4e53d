@@ -1,0 +1,7 @@
+package lambda;
+
+@FunctionalInterface
+public interface ReverseNumber {
+
+	int reverse(int n);
+}

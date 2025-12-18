@@ -1,0 +1,10 @@
+package lambda;
+
+
+
+@Functional Interface
+public interface even_odd {
+
+	
+	int even_odd(int n);
+}

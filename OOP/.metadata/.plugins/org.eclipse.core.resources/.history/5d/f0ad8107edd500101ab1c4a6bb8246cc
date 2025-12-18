@@ -1,0 +1,7 @@
+package Abstraction;
+
+public abstract class Parent {
+	public void carLoan() {
+		System.out.println("Car load paid by Parent");
+	}
+}

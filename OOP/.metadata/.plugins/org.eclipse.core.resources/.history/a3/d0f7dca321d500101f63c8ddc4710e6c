@@ -1,0 +1,9 @@
+package Abstraction;
+
+public class Raju extends Human{
+	
+	@Override
+	public void read() {
+		
+	}
+}

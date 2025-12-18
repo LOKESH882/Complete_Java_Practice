@@ -1,0 +1,80 @@
+package jdbc_programs;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+import java.util.Scanner;
+
+public class MenuDriven {
+	static String url = "jdbc:mysql://localhost:3306/lokesh1";
+	static String user = "root";
+	static String pass = "Lokesh@882";
+    Scanner sc = new Scanner(System.in);
+    static PreparedStatement prstmt = null;
+    static Statement stmt = null;
+    static Connection conn = null;
+    static ResultSet rs= null;
+	public static void BoilerPlate() {
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			System.out.println("Driver Loaded...");
+			conn = DriverManager.getConnection(url,user,pass);
+			System.out.println("Connection Created...");
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	
+	public static void Read() throws SQLException {
+		stmt = conn.createStatement(); 
+		String q= "Select * from student";
+		rs= stmt.executeQuery(q);
+		while(rs.next()) {
+			System.out.println();
+			System.out.println("ID->"+rs.getInt(1));
+			System.out.println("AGE->"+rs.getInt(2));
+			System.out.println("CITY->"+rs.getString(3));
+			System.out.println("NAME->"+rs.getString(4));
+			System.out.println("===========================");
+		}
+	}
+	
+	public static void Insert() throws SQLException {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Id: ");
+		int id = sc.nextInt();
+		System.out.println("Enter The Age: ");
+		int age = sc.nextInt();
+		System.out.println("Enter The Name: ");
+		String name = sc.next();
+		System.out.println("Enter The City: ");
+		String city = sc.next();
+		
+		String q= "Insert into student values(?,?,?,?)";
+		prstmt = conn.prepareStatement(q);
+		prstmt.setInt(1, id);
+		prstmt.setInt(2, age);
+		prstmt.setString(1, name);
+		prstmt.setString(1, city);
+		System.out.println(stmt.executeUpdate(q)+" Rows Affected");
+		
+	}
+	public static void main(String[] args) {
+		BoilerPlate();
+		System.out.println("Select Option...");
+		System.out.println("1.Insert");
+		System.out.println("2.Read");
+		System.out.println("3.Update");
+		System.out.println("4.Delete");
+
+	}
+
+}

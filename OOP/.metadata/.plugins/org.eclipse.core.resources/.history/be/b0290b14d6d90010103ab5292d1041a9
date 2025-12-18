@@ -1,0 +1,59 @@
+
+package lambda;
+
+public class Driver {
+	public static void main(String[] args) {
+		
+		
+		even_odd eo=(n)->{
+			if(n%2==0) {
+				return "even";
+			}
+			return "odd";
+			};
+//			System.out.println(eo.even_odd(9));
+			
+			
+			
+			Prime p=(n)->
+				{
+				for(int i=2;i<=n/2;i++) {
+					if(n%i==0) {
+						return false;
+					}
+					
+				}
+				return true;
+			};
+				
+//			System.out.println(p.isPrime(7));
+			Cube c=(int n)->{
+				return n*n*n;
+			};
+//			System.out.println(c.cube(4));
+			
+			
+			Squar s=(n)->{
+				return n*n;
+			};
+//			System.out.println(s.sqr(6));
+			Maximum m=(int a,int b)->{
+				if(a>b) {
+					return a;
+				}
+				else
+					return b;
+			};
+//			System.out.println(m.max(6, 8));
+			Positive p1=(n)->{
+				if(n<0) {
+					return n*-1;
+				}
+				else
+					return n;
+			};
+			System.out.println(p1.positiveNumber(-8));
+			System.out.println(p1.positiveNumber(8));
+	}
+	}
+

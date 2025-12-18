@@ -1,0 +1,19 @@
+package Abstraction;
+
+public class Vehicle {
+	String color;
+	double price;
+	
+	
+	Vehicle(String color, double price){
+		this.color=color;
+		this.price=price;
+		
+	}
+}
+
+class Bike extends Vehicle{
+	Bike(){
+		super("Black",680000);
+	}
+}

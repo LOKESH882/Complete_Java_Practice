@@ -1,0 +1,17 @@
+package staticMembers;
+
+public class India {
+	static String pm ="Narendra";
+	public static void maharashtra() {
+		System.out.println(pm);
+	}
+	public static void karnataka() {
+		System.out.println(pm);
+	}
+	public static void main(String[] args) {
+		maharashtra();
+		karnataka();
+
+	}
+
+}

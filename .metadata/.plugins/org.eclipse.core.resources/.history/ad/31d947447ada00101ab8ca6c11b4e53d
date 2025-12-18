@@ -1,0 +1,10 @@
+package lambda;
+
+
+
+@FunctionalInterface
+public interface even_odd {
+
+	
+	String even_odd(int n);
+}

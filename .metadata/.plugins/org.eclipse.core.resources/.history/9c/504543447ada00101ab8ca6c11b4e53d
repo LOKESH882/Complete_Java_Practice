@@ -1,0 +1,7 @@
+package lambda;
+
+
+@FunctionalInterface
+public interface Cube {
+	int cube(int n);
+}

@@ -1,0 +1,29 @@
+package numbers_Test;
+
+import java.util.Scanner;
+
+public class ArmstrongNo {
+
+	public static void main(String[] args) {
+//		System.out.println("enter the number: ");
+//		Scanner sc = new Scanner(System.in);
+		
+		System.out.println(power(5,3));
+	}
+	public static int count(int n) {
+		int count=0;int t=n;
+		while(t!=0) {
+			count++;
+			t=t/10;
+		}
+		return count;
+	}
+	public static int power(int b,int p) {
+		int power=1;
+		for(int i=1;i<=p;i++) {
+			power=power*b;
+		}
+		return power;
+	}
+
+}

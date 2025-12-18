@@ -1,0 +1,22 @@
+package jdbc_programs;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class MenuDriven {
+	public static void BoilerPlate() {
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			Connection conn = DriverManager.getConnection(url,user,pass);
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	public static void main(String[] args) {
+		
+
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;numberTest&apos;" deleteContents="false" description="Delete resource &apos;numberTest&apos;" element1="/numberTest" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1762058474036"/>
+</session>

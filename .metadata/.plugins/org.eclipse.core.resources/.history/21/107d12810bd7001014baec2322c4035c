@@ -1,0 +1,60 @@
+package jdbc_programs;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.Scanner;
+
+public class Create {
+
+	public static void main(String[] args) {
+		int a=1;
+		PreparedStatement stmt = null;
+		String url = "jdbc:mysql://localhost:3306/lokesh1";
+		String user = "root";
+		String pass = "Lokesh@882";
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			Connection conn = DriverManager.getConnection(url,user,pass);
+			
+			
+			
+			
+		switch(a) {
+			
+		case 1:{
+			String q = "Insert into student values(?,?,?,?)";
+			
+			stmt = conn.prepareStatement(q);
+			stmt.setInt(1, 7);
+			stmt.setInt(2, 24);
+			stmt.setString(3, "mumbai");
+			stmt.setString(4, "vaibhav");
+			
+			System.out.println("Rows Affected "+stmt.executeUpdate());
+			System.out.println("1.Add Student");
+			System.out.println("2.stop");
+			
+			System.out.println("Enter Option : ");
+			Scanner sc = new Scanner(System.in);
+			 a=sc.nextInt();
+		}
+		break;
+		case 2:{
+			stmt.close();
+			System.out.println("statement Closed...");
+		}
+		}
+		
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+
+	}
+	
+}
