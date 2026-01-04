@@ -1,5 +1,0 @@
-package lambda;
-@FunctionalInterface
-public interface Positive {
-	int positiveNumber(int n);
-}

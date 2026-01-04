@@ -12,6 +12,11 @@ public class Student {
 	private String name;
 	private String city;
 	
+	public Student(int id) {
+		super();
+		this.id = id;
+	}
+	
 	public Student(int id, String name, String city) {
 		super();
 		this.id = id;

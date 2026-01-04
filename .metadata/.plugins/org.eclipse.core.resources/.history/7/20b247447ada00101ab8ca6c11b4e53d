@@ -1,5 +1,0 @@
-package lambda;
-@FunctionalInterface
-public interface SingleDigit {
-	boolean isSingleDigit(int n);
-}
